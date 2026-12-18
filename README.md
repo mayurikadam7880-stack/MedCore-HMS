@@ -1,5 +1,9 @@
 # 🏥 MedCore-HMS – Hospital Management System
+## 🌐 Live Demo
 
+**Live Website:** Coming Soon
+
+**Run Locally:**(https://medcore-hms-1-8ze4.onrender.com/)
 ## 📌 About the Project
 
 **MedCore-HMS** is a Full Stack Hospital Management System designed to simplify and manage hospital operations through a web-based application.
