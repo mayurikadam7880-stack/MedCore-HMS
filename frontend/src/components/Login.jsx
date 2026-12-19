@@ -18,7 +18,7 @@ async function handleLogin(e) {
   setLoading(true)
   try {
     const response = await fetch(
-      `http://${window.location.hostname}:5000/api/login`,
+      `${import.meta.env.VITE_API_URL}/api/login`
       {
         method: 'POST',
         headers: {
